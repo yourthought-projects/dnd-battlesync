@@ -8,21 +8,29 @@
 </head>
 <body>
     <div class="container">
-        <h1>D&D BattleSync</h1>
+        <h1>D&D BattleSync <span style="font-size: 0.5em; color: green;">● Online</span></h1>
         
         <div id="monster-card" class="card">
-            <h2 id="monster-name">Cargando monstruo...</h2>
+            <h2 id="monster-name">Cargando...</h2>
+            <img id="monster-img" src="" alt="" style="max-width: 200px; display:none;">
+            
             <div class="stats">
                 <p><strong>Tipo:</strong> <span id="monster-type">-</span></p>
-                <p><strong>Puntos de Vida (HP):</strong> <span id="monster-hp">-</span></p>
-                <p><strong>Clase de Armadura (AC):</strong> <span id="monster-ac">-</span></p>
+                <p><strong>HP (Vida):</strong> <span id="monster-hp" style="font-size: 1.5em; font-weight: bold; color: #ff5252;">-</span></p>
+                <p><strong>AC (Armadura):</strong> <span id="monster-ac">-</span></p>
+            </div>
+
+            <div style="margin-top: 15px;">
+                <button id="btn-attack" style="background-color: orange;">⚔️ Atacar (-10 HP)</button>
             </div>
         </div>
 
-        <button onclick="cargarMonstruo('adult-black-dragon')">Invocar Dragón</button>
-        <button onclick="cargarMonstruo('goblin')">Invocar Goblin</button>
+        <hr style="border-color: #444;">
+        <p>Seleccionar Monstruo (Resetea la vida):</p>
+        <button id="btn-dragon">Invocar Dragón</button>
+        <button id="btn-goblin">Invocar Goblin</button>
     </div>
 
-    <script src="app.js"></script>
+    <script type="module" src="app.js"></script>
 </body>
 </html>
