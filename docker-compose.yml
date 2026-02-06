@@ -1,0 +1,9 @@
+services:
+  web:
+    image: nginx:alpine
+    container_name: dnd_battlesync_server
+    ports:
+      - "8080:80"  # Mapeamos el puerto 8080 de tu PC al 80 del contenedor
+    volumes:
+      - ./src:/usr/share/nginx/html  # Conecta tu carpeta 'src' al servidor
+    restart: always
